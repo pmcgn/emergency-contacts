@@ -12,3 +12,6 @@ dist/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Personal contact File
+myContacts.json
