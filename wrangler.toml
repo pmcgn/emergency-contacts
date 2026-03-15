@@ -1,0 +1,14 @@
+name = "emergency-contacts"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# Secrets are NOT listed here — they are set via wrangler CLI or Cloudflare dashboard.
+# For local dev, copy .dev.vars.example to .dev.vars and fill in real values.
+#
+# Required secrets:
+#   APP_PASSWORD        — the password users must enter
+#   EMERGENCY_CONTACTS  — JSON array of contact objects (see .dev.vars.example)
+#
+# Set production secrets with:
+#   wrangler secret put APP_PASSWORD
+#   wrangler secret put EMERGENCY_CONTACTS

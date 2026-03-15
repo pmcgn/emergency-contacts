@@ -1,0 +1,7 @@
+# Copy this file to .dev.vars (which is git-ignored) and fill in real values.
+# Wrangler reads .dev.vars automatically during `wrangler dev`.
+
+APP_PASSWORD=changeme
+
+# Must be a valid JSON array. Supported fields per contact: name (required), phone, email, note.
+EMERGENCY_CONTACTS=[{"name":"Police","phone":"110","note":"Emergency"},{"name":"Fire & Ambulance","phone":"112","note":"Emergency"},{"name":"Alice Smith","phone":"+49-555-0100","email":"alice@example.com"},{"name":"Bob Jones","phone":"+49-555-0101","note":"After-hours only"}]
